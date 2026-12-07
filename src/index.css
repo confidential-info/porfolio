@@ -1,0 +1,251 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Shadcn variables */
+    --background: oklch(0.98 0 0);
+    --foreground: oklch(0.145 0 0);
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.145 0 0);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.145 0 0);
+    --primary: oklch(0.6 0.18 270);
+    --primary-foreground: oklch(0.98 0 0);
+    --secondary: oklch(0.97 0 0);
+    --secondary-foreground: oklch(0.145 0 0);
+    --muted: oklch(0.97 0 0);
+    --muted-foreground: oklch(0.556 0 0);
+    --accent: oklch(0.97 0 0);
+    --accent-foreground: oklch(0.145 0 0);
+    --destructive: oklch(0.577 0.245 27.325);
+    --border: oklch(0.922 0 / 0.1);
+    --input: oklch(1 0 0 / 0.15);
+    --ring: oklch(0.6 0.18 270);
+    --chart-1: oklch(0.87 0 0);
+    --chart-2: oklch(0.556 0 0);
+    --chart-3: oklch(0.439 0 0);
+    --chart-4: oklch(0.371 0 0);
+    --chart-5: oklch(0.269 0 0);
+    --radius: 0.625rem;
+    --sidebar: oklch(0.985 0 0);
+    --sidebar-foreground: oklch(0.145 0 0);
+    --sidebar-primary: oklch(0.6 0.18 270);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.97 0 0);
+    --sidebar-accent-foreground: oklch(0.145 0 0);
+    --sidebar-border: oklch(0.922 0 / 0.1);
+    --sidebar-ring: oklch(0.556 0 0);
+
+    /* Portfolio theme colors - Light Mode (Electric Blue primary) */
+    --theme-primary: oklch(0.55 0.22 250); /* Vivid electric blue */
+    --theme-primary-light: oklch(0.68 0.2 250); /* Lighter electric blue */
+    --theme-primary-dark: oklch(0.45 0.24 250); /* Darker electric blue */
+    --theme-primary-muted: oklch(0.93 0.08 250); /* Light electric blue tint */
+    --theme-border-accent: oklch(0.72 0.16 250); /* Electric blue border */
+    --theme-accent-cyan: oklch(0.65 0.15 210); /* Crisp sky-cyan accent */
+
+    /* Section backgrounds - Light Mode (2-color alternating: Royal Blue & White) */
+    --theme-section-bg-blue: linear-gradient(
+      135deg,
+      #004ac6 0%,
+      #2563eb 100%
+    ); /* Rich royal blue for Hero & Experience */
+    --theme-section-bg-white: var(
+      --theme-surface
+    ); /* Pure white for Skills & Projects */
+    --theme-section-text-primary: #ffffff; /* Crisp white text on royal blue */
+    --theme-section-text-secondary: #dbe1ff; /* Soft ice-blue text */
+    --theme-section-text-muted: #b4c5ff; /* Muted periwinkle text */
+
+    /* Surface colors */
+    --theme-surface: oklch(1 0 0); /* Pure white */
+    --theme-surface-elevated: oklch(0.99 0 0); /* Slightly off-white */
+    --theme-surface-sunken: oklch(0.96 0.01 250); /* Subtle cool gray */
+    --theme-card-bg: oklch(1 0 0); /* White cards */
+    --theme-card-border: oklch(0.88 0.02 250); /* Subtle cool border */
+    --theme-card-hover-border: oklch(
+      0.62 0.2 250
+    ); /* Electric blue border on hover */
+
+    /* Text colors */
+    --theme-text-primary: oklch(0.15 0.02 250); /* Near black */
+    --theme-text-secondary: oklch(0.45 0.02 250); /* Medium gray */
+    --theme-text-muted: oklch(0.6 0.01 250); /* Light gray */
+    --theme-text-inverse: oklch(0.99 0 0); /* White text */
+
+    /* Sidebar/Nav backgrounds */
+    --theme-sidebar-bg: oklch(1 0 0 / 0.85); /* Semi-transparent white */
+    --theme-sidebar-border: oklch(0.88 0.02 250);
+    --theme-nav-bg: oklch(1 0 0 / 0.85);
+
+    /* Footer colors - Light Mode */
+    --theme-footer-bg: oklch(0.08 0 0); /* Near black */
+    --theme-footer-border: oklch(1 0 0 / 0.1); /* Subtle white border */
+    --theme-footer-text-primary: oklch(0.98 0 0); /* White text */
+    --theme-footer-text-secondary: oklch(0.7 0 0); /* Muted white */
+    --theme-footer-text-muted: oklch(0.55 0 0); /* More muted */
+
+    /* Glow/shadow colors */
+    --theme-glow-primary: oklch(0.55 0.22 250 / 0.3);
+    --theme-glow-cyan: oklch(0.65 0.15 210 / 0.3);
+
+    /* Scrollbar */
+    --theme-scrollbar-thumb: oklch(0.68 0.16 250);
+    --theme-scrollbar-track: oklch(0.95 0.01 250);
+  }
+
+  .dark {
+    --background: oklch(0.08 0 0);
+    --foreground: oklch(0.985 0 0);
+    --card: oklch(0.12 0 0);
+    --card-foreground: oklch(0.985 0 0);
+    --popover: oklch(0.12 0 0);
+    --popover-foreground: oklch(0.985 0 0);
+    --primary: oklch(0.75 0.16 270);
+    --primary-foreground: oklch(0.08 0 0);
+    --secondary: oklch(0.15 0 0);
+    --secondary-foreground: oklch(0.985 0 0);
+    --muted: oklch(0.15 0 0);
+    --muted-foreground: oklch(0.65 0 0);
+    --accent: oklch(0.15 0 0);
+    --accent-foreground: oklch(0.985 0 0);
+    --destructive: oklch(0.704 0.191 22.216);
+    --border: oklch(1 0 0 / 0.08);
+    --input: oklch(1 0 0 / 0.15);
+    --ring: oklch(0.75 0.16 270);
+    --chart-1: oklch(0.87 0 0);
+    --chart-2: oklch(0.556 0 0);
+    --chart-3: oklch(0.439 0 0);
+    --chart-4: oklch(0.371 0 0);
+    --chart-5: oklch(0.269 0 0);
+    --sidebar: oklch(0.12 0 0);
+    --sidebar-foreground: oklch(0.985 0 0);
+    --sidebar-primary: oklch(0.75 0.16 270);
+    --sidebar-primary-foreground: oklch(0.08 0 0);
+    --sidebar-accent: oklch(0.15 0 0);
+    --sidebar-accent-foreground: oklch(0.985 0 0);
+    --sidebar-border: oklch(1 0 0 / 0.08);
+    --sidebar-ring: oklch(0.65 0 0);
+
+    /* Portfolio theme colors - Dark Mode (Electric Blue primary) */
+    --theme-primary: oklch(0.68 0.2 250); /* Vivid electric blue */
+    --theme-primary-light: oklch(0.76 0.18 250); /* Lighter electric blue */
+    --theme-primary-dark: oklch(0.55 0.22 250); /* Darker electric blue */
+    --theme-primary-muted: oklch(0.22 0.1 250); /* Deep electric blue tint */
+    --theme-border-accent: oklch(0.55 0.18 250); /* Electric blue border */
+    --theme-accent-cyan: oklch(0.78 0.15 205); /* Crisp sky-cyan accent */
+
+    /* Section backgrounds - Dark Mode (2-color alternating: Deep Blue & Near Black) */
+    --theme-section-bg-blue: oklch(
+      0.16 0.06 250
+    ); /* Deep blue for Hero & Experience */
+    --theme-section-bg-white: var(
+      --theme-surface
+    ); /* Near black for Skills & Projects */
+    --theme-section-text-primary: oklch(
+      0.98 0.01 250
+    ); /* Crisp light text on deep blue */
+    --theme-section-text-secondary: oklch(
+      0.82 0.02 250
+    ); /* Medium light text */
+    --theme-section-text-muted: oklch(0.62 0.02 250); /* Muted text */
+
+    /* Surface colors */
+    --theme-surface: oklch(
+      0.09 0.01 250
+    ); /* Near black with subtle cool tint */
+    --theme-surface-elevated: oklch(0.12 0.01 250); /* Slightly elevated */
+    --theme-surface-sunken: oklch(0.13 0.01 250); /* Card inner background */
+    --theme-card-bg: oklch(0.12 0.01 250); /* Dark cards */
+    --theme-card-border: oklch(1 0 0 / 0.08); /* Subtle border */
+    --theme-card-hover-border: oklch(
+      0.68 0.2 250 / 0.55
+    ); /* Electric blue border on hover */
+
+    /* Text colors */
+    --theme-text-primary: oklch(0.98 0 0); /* Near white */
+    --theme-text-secondary: oklch(0.72 0.01 250); /* Medium cool gray */
+    --theme-text-muted: oklch(0.56 0.01 250); /* Muted cool gray */
+    --theme-text-inverse: oklch(0.09 0 0); /* Dark text */
+
+    /* Sidebar/Nav backgrounds */
+    --theme-sidebar-bg: oklch(0.11 0.01 250 / 0.9);
+    --theme-sidebar-border: oklch(1 0 0 / 0.08);
+    --theme-nav-bg: oklch(0.11 0.01 250 / 0.9);
+
+    /* Footer colors - Dark Mode (elevated surface with electric blue accent) */
+    --theme-footer-bg: oklch(0.11 0.01 250); /* Elevated dark surface */
+    --theme-footer-border: oklch(
+      0.55 0.18 250 / 0.3
+    ); /* Electric blue tinted border */
+    --theme-footer-text-primary: oklch(0.98 0.01 250); /* Crisp light text */
+    --theme-footer-text-secondary: oklch(0.82 0.02 250); /* Medium light text */
+    --theme-footer-text-muted: oklch(0.62 0.02 250); /* Muted text */
+
+    /* Glow/shadow colors */
+    --theme-glow-primary: oklch(0.68 0.2 250 / 0.4);
+    --theme-glow-cyan: oklch(0.78 0.15 205 / 0.35);
+
+    /* Scrollbar */
+    --theme-scrollbar-thumb: oklch(0.55 0.18 250);
+    --theme-scrollbar-track: oklch(0.12 0.01 250);
+  }
+
+  * {
+    outline-color: var(--ring);
+    outline-color: color-mix(in oklch, var(--ring) 50%, transparent);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+  }
+
+  html {
+    @apply font-sans;
+    scroll-behavior: smooth;
+  }
+
+  /* Custom scrollbar using theme colors */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--theme-scrollbar-track);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--theme-scrollbar-thumb);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--theme-primary);
+  }
+
+  /* Selection colors */
+  ::selection {
+    background: var(--theme-primary-muted);
+    color: var(--theme-text-primary);
+  }
+  .dark ::selection {
+    background: var(--theme-primary-muted);
+    color: var(--theme-text-primary);
+  }
+
+  /* Section background overrides - 2-Color Alternating Theme */
+  /* Hero (#home) & Experience (#work) - Blue */
+  #home,
+  #work {
+    background: var(--theme-section-bg-blue);
+    color: var(--theme-section-text-primary);
+  }
+
+  /* Skills (#skills) & Projects (#projects) - White (Light) / Surface (Dark) */
+  #skills,
+  #projects {
+    background: var(--theme-section-bg-white);
+    color: var(--theme-text-primary);
+  }
+}

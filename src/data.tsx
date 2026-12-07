@@ -195,7 +195,7 @@ export const PROJECTS = [
     id: 1,
     title: "Respondex",
     description:
-      "A full-stack e-commerce solution built with Next.js, featuring product catalog, cart, payment integration, and order management.",
+      "Developed a full-stack CRM platform using Next.js, TypeScript, and Shadcn UI, featuring 5+ modules including Customers, Invoices, Tickets, Products, and Attendance. Integrated Convex for real-time data synchronization, WhatsApp Business messaging through Evolution API and Meta Cloud API, and WorkOS authentication with Role-Based Access Control (RBAC) for secure user management.",
     tech: [
       "Next.js",
       "Node.js",
@@ -212,7 +212,7 @@ export const PROJECTS = [
     id: 2,
     title: "New Finance",
     description:
-      "Collaborative task management tool with real-time updates, team workspaces, Kanban boards, and progress tracking.",
+      "Built a multi-tenant financial management platform using Next.js, Prisma ORM, and PostgreSQL, enabling organizations to manage financial operations, teams, and accounting records. Implemented accounting workflows for GST transactions, Credit Notes, Debit Notes, and Cash, Bank, and Journal Vouchers, along with financial reporting modules such as Trial Balance and Balance Sheet. Integrated Better Auth for secure authentication and company-specific data isolation.",
     tech: ["NextJS", "Node.js", "Prisma", "Tailwind CSS", "Better Auth"],
     category: "Web App",
     type: "Company Project",
@@ -222,7 +222,7 @@ export const PROJECTS = [
     id: 3,
     title: "Budget Tracker",
     description:
-      "Real-time cryptocurrency price tracking app with live charts, portfolio management, and market alerts using WebSocket.",
+      "Developed a personal budget management application with individual user authentication, allowing users to create category-based budgets, assign spending limits, and track expenses against allocated budgets. Implemented interactive monthly charts and spending analytics to visualize financial activity and help users monitor their budget utilization.",
     tech: ["React", "Node.js", "TypeScript", "Drizzle", "Clerk"],
     category: "Web App",
     type: "Personal Project",
@@ -232,7 +232,7 @@ export const PROJECTS = [
     id: 4,
     title: "Bank Management System",
     description:
-      "Real-time cryptocurrency price tracking app with live charts, portfolio management, and market alerts using WebSocket.",
+      "Developed a comprehensive Bank Management System in C++ featuring 5+ menu-driven options for user and administrative operations. Applied object-oriented programming with dedicated classes for different banking entities, implemented file handling for persistent data storage, and integrated error-handling mechanisms to improve reliability and maintainability.",
     tech: ["C++"],
     category: "Command Line App",
     type: "Personal Project",
@@ -242,7 +242,7 @@ export const PROJECTS = [
     id: 5,
     title: "Todo List",
     description:
-      "Real-time cryptocurrency price tracking app with live charts, portfolio management, and market alerts using WebSocket.",
+      "Built a task management application using Next.js and Drizzle ORM, enabling users to efficiently create, manage, and delete todo items. Implemented date-wise task organization and interactive chart visualizations to provide an overview of daily task activity and productivity.",
     tech: ["NextJS", "Typescript", "Rechart", "Drizzle"],
     category: "Command Line App",
     type: "Personal Project",

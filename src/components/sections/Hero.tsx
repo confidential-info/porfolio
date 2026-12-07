@@ -12,7 +12,7 @@ function Hero() {
           <p className="w-full text-sm font-normal sm:text-lg">
             Passionate <RotatingWords />
           </p>
-          <div className="mt-6 flex w-full flex-col items-stretch justify-center gap-4 sm:w-auto sm:flex-row sm:items-center md:justify-start">
+          <div className="mt-6 flex w-full flex-row items-stretch justify-center gap-4 sm:w-auto sm:items-center md:justify-start">
             <button className="px-6 py-3 bg-white text-[#004ac6] rounded-md font-semibold transition-all hover:scale-105 hover:bg-[#eff4ff] w-full sm:w-auto shadow-[0_4px_14px_0_rgba(0,0,0,0.2)]">
               Explore More
             </button>

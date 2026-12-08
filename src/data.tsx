@@ -166,7 +166,7 @@ export const EXPERIENCES = [
     role: "NextJS Developer",
     company: "Codeation",
     location: "Remote",
-    period: "2025 — Present",
+    period: "March 2025 — Present",
     current: true,
     bullets: [
       "Built responsive React and Next.js interfaces with smooth state transitions and reusable component patterns.",
@@ -179,7 +179,7 @@ export const EXPERIENCES = [
     role: "FullStack Intern",
     company: "JungleWords (Delta School)",
     location: "Mohali",
-    period: "2024 — 2025",
+    period: "April 2024 — September 2024",
     current: false,
     bullets: [
       "Built responsive React and Next.js interfaces with smooth state transitions and reusable component patterns.",

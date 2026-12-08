@@ -147,7 +147,7 @@ export const SKILLS = [
     label: "LANG",
     description:
       "Applying programming fundamentals, problem-solving, and logical thinking to build efficient software solutions.",
-    skill: ["JavaScript", "C++", "Java(Basics)", "Python"],
+    skill: ["JavaScript", "Typescript", "C++", "Python"],
   },
   {
     title: "Deployment",

@@ -182,11 +182,11 @@ export const EXPERIENCES = [
     period: "April 2024 — September 2024",
     current: false,
     bullets: [
-      "Built responsive React and Next.js interfaces with smooth state transitions and reusable component patterns.",
-      "Designed PostgreSQL schemas using Drizzle and Prisma, cutting API query latency across core dashboards.",
-      "Collaborated on real-time backend workflows powered by Node.js and Convex.",
+      "Built responsive React interfaces with smooth state transitions and reusable component patterns.",
+      "Designed MySQL schemas using Drizzle, cutting API query latency across core dashboards.",
+      "Collaborated on real-time backend workflows powered by Node.js.",
     ],
-    tech: ["NextJS", "React", "NodeJS", "PostgreSQL", "Prisma", "Convex"],
+    tech: ["React", "NodeJS", "MySQL", "Drizzle"],
   },
 ];
 

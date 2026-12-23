@@ -127,7 +127,7 @@ export const SKILLS = [
     label: "UI",
     description:
       "Building responsive, interactive, and user-friendly web interfaces with modern frontend technologies.",
-    skill: ["HTML5", "CSS", "JavaScript", "React", "NextJS"],
+    skill: ["HTML5", "CSS", "JavaScript", "React.js", "Next.js"],
   },
   {
     title: "Backend Development",
@@ -137,7 +137,7 @@ export const SKILLS = [
     label: "API",
     description:
       "Developing scalable server-side applications, managing databases, and building efficient data-driven systems.",
-    skill: ["NodeJS", "MySQL", "PostgreSQL", "Drizzle", "Prisma", "Convex"],
+    skill: ["Node.js", "Express.js", "MySQL", "PostgreSQL", "Drizzle", "Prisma", "Convex"],
   },
   {
     title: "Programming Language",
@@ -173,7 +173,7 @@ export const EXPERIENCES = [
       "Designed PostgreSQL schemas using Drizzle and Prisma, cutting API query latency across core dashboards.",
       "Collaborated on real-time backend workflows powered by Node.js and Convex.",
     ],
-    tech: ["NextJS", "React", "NodeJS", "PostgreSQL", "Prisma", "Convex"],
+    tech: ["Next.js", "React.js", "Node.js", "PostgreSQL", "Prisma", "Convex"],
   },
   {
     role: "FullStack Intern",
@@ -186,7 +186,7 @@ export const EXPERIENCES = [
       "Designed MySQL schemas using Drizzle, cutting API query latency across core dashboards.",
       "Collaborated on real-time backend workflows powered by Node.js.",
     ],
-    tech: ["React", "NodeJS", "MySQL", "Drizzle"],
+    tech: ["React", "Node.js", "MySQL", "Drizzle"],
   },
 ];
 
@@ -223,7 +223,7 @@ export const PROJECTS = [
     title: "Budget Tracker",
     description:
       "Developed a personal budget management application with individual user authentication, allowing users to create category-based budgets, assign spending limits, and track expenses against allocated budgets. Implemented interactive monthly charts and spending analytics to visualize financial activity and help users monitor their budget utilization.",
-    tech: ["React", "Node.js", "TypeScript", "Drizzle", "Clerk"],
+    tech: ["React.js", "Node.js", "JavaScript", "Drizzle", "Clerk", "Express.js"],
     category: "Web App",
     type: "Personal Project",
     type_icon: LockOpen,
